@@ -3,7 +3,7 @@
 ## 1. Summary 
 ### 1.1 Project Overview
        
-A web app for Tracking Nutrition, Fitness and Health. This web app will be built with Java in Spring Framework, Tomcat and MySQL.
+A web app for Tracking Nutrition, Fitness and Health. This web app will be built with Python in Django Framework, Tomcat and MySQL.
 The details of the project can be found in [Piazza](https://piazza.com/boun.edu.tr/fall2016/swe573/resources).
 
 ### 1.2 Purpose and Scope of this Specification
@@ -39,7 +39,7 @@ Joining The Nutrition Tracker shall be user friendly and secure.
 * The amount of burned calories.
 * the basal metabolic rate. (by calories) 
 * The amount of exercise (by calories)
-* The details of food items (Vitamins, proteins, minerals, lipids etc.?
+* The details of food items (Vitamins, proteins, minerals, lipids etc.)
 * A weekly, monthly chart for calorie consumption.
 * A weekly, monthly, yearly chart for weight change.
 
@@ -54,24 +54,21 @@ Joining The Nutrition Tracker shall be user friendly and secure.
 
 
 ### 2.4 Profile Page
+* The Software shall Calculate the Body Mass Index 
 * The Profile page shall display the user account information
 * The Profile page shall display the body details of the user (Gender, date of birth, height, weight, BMI)
 * The Profile page shall display the weight goal of the user.
 
-### 2.5 
+### 2.5 Charts Page
+* The Charts page shall display the chart for calorie consumption. (ex. last 7 days, last 2 weeks) 
+* The Profile page shall display the chart for weight change.
 
-
-
-### 2.6 
-
-
-
-### 2.7 Admin Panel
+### 2.6 Admin Panel
 
 * Admin must manage users and their permissions. 
 * Admin must reset the password for a user when needed.
 * Admin shall send notifications to all members.
 
-### 2.8 About
+### 2.7 About
 
 * There must be a place that describes the Nutrition Tracker
