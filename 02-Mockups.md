@@ -1,2 +1,2 @@
-![new mockup 1](https://cloud.githubusercontent.com/assets/8589660/20526807/ce11c8a6-b0d6-11e6-8466-9f076d240876.png)
+![new mockup 1](https://cloud.githubusercontent.com/assets/8589660/20526863/0601b096-b0d7-11e6-8adb-e9689cef42b4.png)
 ![food](https://cloud.githubusercontent.com/assets/8589660/20526808/d073aa42-b0d6-11e6-9220-c9da7f9390fc.png)
