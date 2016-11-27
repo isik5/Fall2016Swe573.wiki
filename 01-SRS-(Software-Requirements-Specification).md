@@ -3,7 +3,7 @@
 ## 1. Summary 
 ### 1.1 Project Overview
        
-A web app for Tracking Nutrition, Fitness and Health. This web app will be built with Python in Django Framework, Tomcat and MySQL.
+A web app for Tracking Nutrition, Fitness and Health. This web app will be built with Python in Django Framework, Gunicorn and Sqlite3.
 The details of the project can be found in [Piazza](https://piazza.com/boun.edu.tr/fall2016/swe573/resources).
 
 ### 1.2 Purpose and Scope of this Specification
