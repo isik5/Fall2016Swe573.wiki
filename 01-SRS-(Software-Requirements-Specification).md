@@ -8,7 +8,7 @@ The details of the project can be found in [Piazza](https://piazza.com/boun.edu.
 
 ### 1.2 Purpose and Scope of this Specification
 
-The purpose of this documentation is to address the requirements related to the Nutrition Tracker. The Nutrition Tracker is a web-based software offering nutrition, fitness, health tracking also log diet, exercise and notes.
+The purpose of this documentation is to address the requirements related to the Calorie Watcher. Calorie Watcher is a web-based software offering nutrition, fitness, health tracking also log diet, exercise and notes.
 
 ## 2. Software Description
 ### 2.1 Sign Up
