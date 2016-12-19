@@ -13,7 +13,7 @@ The purpose of this documentation is to address the requirements related to the 
 ## 2. Software Description
 ### 2.1 Sign Up
 
-Joining The Nutrition Tracker shall be user friendly and secure.  
+Joining The Calorie Watcher shall be user friendly and secure.  
 
 ### 2.1.1 User
 
@@ -71,4 +71,4 @@ Joining The Nutrition Tracker shall be user friendly and secure.
 
 ### 2.7 About
 
-* There must be a place that describes the Nutrition Tracker
+* There must be a place that describes the Calorie Watcher
